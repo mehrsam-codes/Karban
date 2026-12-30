@@ -2,7 +2,7 @@
 
 <img src="images/image-md.png" alt="TaskFlow Project Banner" width="100%">
 
-# TaskFlow
+# Karban
 
 ### Plan. Organize. Achieve.
 
@@ -16,7 +16,7 @@
 
 ---
 
-## 🚀 About TaskFlow
+## 🚀 About Karban
 
 TaskFlow is a task management web application designed to help users organize their daily tasks, manage their workflow, and improve productivity.
 
